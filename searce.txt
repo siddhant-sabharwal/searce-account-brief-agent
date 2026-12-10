@@ -1,0 +1,24 @@
+SEARCE: Reimagining the Future of Work with AI.
+
+FOUR PRACTICES
+- AI Outcome Engineering: ship AI solutions tied to measurable business outcomes (revenue lift, cost cut, cycle time).
+- AI Adoption & Change: embed AI into teams and workflows; user enablement, change management.
+- AI Trust & Resilience: security, governance, model risk, data privacy, compliance (DPDP, GDPR).
+- Cloud & AI Platform: modern data + AI platform build on GCP, AWS, Databricks.
+
+PARTNERS
+- Google Cloud Diamond Partner
+- AWS Premier Partner
+- Databricks Partner
+- Anthropic, OpenAI model partners
+
+PROOF POINTS
+- Financial services client: document search time cut from 15–45 minutes to under 30 seconds using RAG + agent.
+- Tech client: 95% cut in platform maintenance effort via infra automation.
+- Invoice validation agents replacing manual 3-way match in AP ops.
+
+CORE PRINCIPLE
+"Outcomes baselined before, verified after." Every engagement starts with a measurable baseline and ends with a verified delta.
+
+ICP SHAPE
+Mid-to-large enterprise, cloud-native or cloud-migrating, document- or data-heavy operations, AI pilots that haven't shipped.

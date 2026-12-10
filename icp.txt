@@ -1,0 +1,14 @@
+IDEAL CUSTOMER PROFILE (India focus)
+
+INDUSTRY: BFSI (private banks, NBFCs, insurers), Retail / D2C, Manufacturing (ops-heavy), Healthcare.
+SIZE: Revenue > ₹1,000 Cr OR > 1,000 employees.
+CLOUD: Existing GCP or AWS footprint; Databricks a plus.
+AI MATURITY: Running pilots but struggling to scale; executive mandate exists but outcomes unclear.
+OPERATIONS: Document-heavy workflows (contracts, invoices, claims, KYC), repetitive analyst work, customer support volume.
+TRIGGERS:
+- Recent CIO/CDO appointment
+- Public AI strategy announcement
+- Earnings call mention of "AI", "automation", "cost optimisation"
+- Regulatory pressure (RBI, SEBI, IRDAI directives)
+- Major cloud migration in last 18 months
+DISQUALIFIERS: fully on-prem with no cloud plan; <200 employees; captive IT of a global parent with no India decision rights.

@@ -1,0 +1,21 @@
+BUYER PERSONAS
+
+CIO
+- Measured on: uptime, security posture, cost per transaction, project delivery.
+- Fears: another failed pilot, vendor lock-in, a public breach.
+- Opener that works: "We helped [similar client] move 3 stalled AI pilots into production in 90 days. Worth a 20-min read-out?"
+
+CDO / Chief Data Officer
+- Measured on: data quality, model performance in prod, data product adoption.
+- Fears: models that drift, governance gaps, teams that don't use the platform.
+- Opener: "Noticed your [X] announcement. We've built the trust layer for 2 BFSI clients post-DPDP — happy to share the pattern."
+
+COO / Head of Operations
+- Measured on: process cycle time, cost per unit, error rate, SLA adherence.
+- Fears: operational disruption, change resistance from frontline teams.
+- Opener: "Your [specific process] likely takes N minutes/unit today. We've baselined and cut similar workflows by 60%+ at [proof]."
+
+CFO
+- Measured on: EBITDA margin, OpEx discipline, ROI on tech spend.
+- Fears: tech spend without payback, vendor overruns.
+- Opener: "Most AI pilots don't show ROI because they skip the baseline. We quote outcome-based deals — pay on verified savings. 15 min?"
